@@ -4,6 +4,7 @@ Author names are abbreviated as initials to keep the list concise.
 
 ## Selected Publications and Preprints
 
+- [RhoAgent] H. Huang*, T. Zhang*, L. Hong*, Z. Lin*, D. He*, J. Wang*, T.-Y. Wu, H. Li, D. Han, L. Yu, J. Jiang, Y. Fan, Y. Shao, I. King, P. Chen, C. K. Kwok, J. J. Collins, Y. Li. [Programmable functional RNA design with a virtual scientist](https://doi.org/10.1038/s41587-026-03362-3). *Nature Biotechnology*, 2026. DOI: 10.1038/s41587-026-03362-3. (*equal contribution)
 - [DHR] L. Hong, Z. Hu, S. Sun, X. Tang, J. Wang, Q. Tan, L. Zheng, S. Wang, S. Xu, I. King, M. Gerstein, Y. Li. [Fast, sensitive detection of protein homologs using deep dense retrieval](https://doi.org/10.1038/s41587-024-02353-6). *Nature Biotechnology*, 2024. DOI: 10.1038/s41587-024-02353-6.
 - [RhoDesign] F. Wong, D. He, A. Krishnan, L. Hong, A. Z. Wang, J. Wang, Z. Hu, S. Omori, A. Li, J. Rao, Q. Yu, W. Jin, T. Zhang, K. Ilia, J. X. Chen, S. Zheng, I. King, Y. Li, J. J. Collins. [Deep generative design of RNA aptamers using structural predictions](https://doi.org/10.1038/s43588-024-00720-6). *Nature Computational Science*, 2024. DOI: 10.1038/s43588-024-00720-6.
 - [RhoFold+] T. Shen, Z. Hu, S. Sun, D. Liu, F. Wong, J. Wang, J. Chen, Y. Wang, L. Hong, J. Xiao, L. Zheng, T. Krishnamoorthi, I. King, S. Wang, P. Yin, J. J. Collins, Y. Li. [Accurate RNA 3D structure prediction using a language model-based deep learning approach](https://doi.org/10.1038/s41592-024-02487-0). *Nature Methods*, 2024. DOI: 10.1038/s41592-024-02487-0.
